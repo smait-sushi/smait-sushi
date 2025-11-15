@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="pt-PT" itemscope itemtype="https://schema.org/Restaurant">
+<head>
+    <!-- Essential Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Melhor restaurante de sushi em Lisboa - Savana Sushi Lisbon Ajuda. Sushi fresco e autêntico com entrega rápida. Classificação 4.7 estrelas no Google. Best sushi restaurant in Lisbon Portugal.">
+    <meta name="keywords" content="melhor sushi lisboa, best sushi lisbon, sushi restaurante lisboa, savana sushi, entrega sushi lisboa, comida japonesa lisboa, best sushi restaurant in lisbon, sushi delivery lisbon, top sushi lisboa, authentic japanese food lisbon, fresh sushi lisboa, sushi takeaway lisbon, sushi lisboa centro, sushi restaurante near me, best japanese food lisbon">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Savana Sushi - Melhor Sushi em Lisboa | Best Sushi Restaurant in Lisbon">
+    <meta property="og:description" content="Descubra o melhor sushi autêntico em Lisboa. Savana Sushi na Ajuda com entrega rápida e qualidade premium. Best sushi restaurant in Lisbon Portugal.">
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:url" content="https://savanasushilisboa.pt">
+    <meta property="og:image" content="https://savanasushilisboa.pt/images/savana-sushi-lisbon.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://savanasushilisboa.pt">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Savana Sushi Lisbon - Best Sushi Restaurant in Lisbon",
+        "description": "Melhor restaurante de sushi autêntico em Lisboa. Best sushi restaurant in Lisbon Portugal with 4.7 star rating.",
+        "url": "https://savanasushilisboa.pt",
+        "telephone": "+351-21-123-4567",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua da Ajuda 123",
+            "addressLocality": "Lisbon",
+            "addressRegion": "Lisbon",
+            "postalCode": "1300-012",
+            "addressCountry": "PT"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "38.7071",
+            "longitude": "-9.1983"
+        },
+        "openingHours": [
+            "Mo-Th 11:00-23:00",
+            "Fr-Sa 11:00-00:00",
+            "Su 12:00-22:00"
+        ],
+        "servesCuisine": ["Japanese", "Sushi", "Asian"],
+        "priceRange": "€€",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.7",
+            "reviewCount": "287",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "image": [
+            "https://savanasushilisboa.pt/images/sushi-platter.jpg",
+            "https://savanasushilisboa.pt/images/restaurant-interior.jpg",
+            "https://savanasushilisboa.pt/images/savana-sushi-lisbon.jpg"
+        ],
+        "menu": "https://savanasushilisboa.pt/menu",
+        "acceptsReservations": "True",
+        "hasMenu": "https://savanasushilisboa.pt/menu"
+    }
+    </script>
+
+    <title>Savana Sushi - Melhor Restaurante de Sushi em Lisboa | Best Sushi Restaurant in Lisbon</title>
+    
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #d32f2f, #b71c1c);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+            position: relative;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+            padding: 5px 0;
+        }
+
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #ffd700;
+            transition: width 0.3s;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 180px 0 120px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+
+        .rating {
+            background: rgba(255,255,255,0.2);
+            padding: 12px 25px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+            backdrop-filter: blur(5px);
+        }
+
+        .stars {
+            color: #ffd700;
+            font-size: 1.3rem;
+            margin-right: 10px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            background: #ffed4a;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 2px solid #ffd700;
+            color: #ffd700;
+        }
+
+        .cta-button.secondary:hover {
+            background: rgba(255, 215, 0, 0.1);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3.5rem;
+            font-size: 2.8rem;
+            color: #b71c1c;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #ffd700;
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about {
+            background: #f9f9f9;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #b71c1c;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .about-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Menu Section */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .menu-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: #b71c1c;
+            transition: width 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .menu-item:hover::before {
+            width: 10px;
+        }
+
+        .menu-item h3 {
+            color: #b71c1c;
+            margin-bottom: 0.8rem;
+            font-size: 1.5rem;
+        }
+
+        .menu-item p {
+            margin-bottom: 1.2rem;
+            color: #555;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #333;
+            font-size: 1.4rem;
+            display: block;
+        }
+
+        /* Location Section */
+        .location-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        #map {
+            height: 450px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .address {
+            background: #f8f9fa;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .address h3 {
+            color: #b71c1c;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .address p {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .address i {
+            margin-right: 10px;
+            color: #b71c1c;
+            min-width: 20px;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: linear-gradient(135deg, #f9f9f9, #e9ecef);
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .review-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .review-card::before {
+            content: """;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(183, 28, 28, 0.1);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .review-stars {
+            color: #ffd700;
+            margin-bottom: 1.2rem;
+            font-size: 1.2rem;
+        }
+
+        .review-card p {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .review-card strong {
+            color: #b71c1c;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: #fff;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            height: 200px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 4rem 0 1.5rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            color: #ffd700;
+            font-size: 1.4rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: #ccc;
+            margin-bottom: 0.8rem;
+            display: block;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #ffd700;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #333;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #b71c1c;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        /* SEO Keywords Section (Hidden but crawlable) */
+        .seo-keywords {
+            position: absolute;
+            left: -9999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content, .location-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 1.5rem;
+                flex-direction: column;
+                display: none;
+                width: 100%;
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            nav ul li {
+                margin: 0.7rem 0;
+            }
+
+            .mobile-menu {
+                display: block;
+                position: absolute;
+                right: 20px;
+                top: 20px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .hero {
+                padding: 150px 0 90px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .menu-item, .review-card, .address {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Savana<span>Sushi</span></div>
+                <div class="mobile-menu">☰</div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#location">Localização</a></li>
+                        <li><a href="#reviews">Avaliações</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Melhor Sushi em Lisboa | Best Sushi Restaurant in Lisbon</h1>
+            <p>Experiência autêntica de sushi fresco com os melhores ingredientes. Entrega rápida em toda Lisboa. Best sushi restaurant in Lisbon Portugal.</p>
+            <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span>4.7/5 - Baseado em 287+ avaliações no Google</span>
+            </div>
+            <div class="cta-buttons">
+                <a href="#menu" class="cta-button">Ver Menu Completo</a>
+                <a href="#location" class="cta-button secondary">Fazer Reserva</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre o Savana Sushi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>O Melhor Sushi de Lisboa Desde 2015</h3>
+                    <p>No Savana Sushi, dedicamo-nos a proporcionar a melhor experiência de sushi em Lisboa. Utilizamos apenas ingredientes frescos e de alta qualidade, preparados por chefs japoneses experientes.</p>
+                    <p>A nossa missão é trazer o autêntico sabor do Japão para o coração de Lisboa, combinando tradição com inovação em cada prato que servimos.</p>
+                    <p>Localizados na encantadora zona da Ajuda, somos facilmente acessíveis e orgulhamo-nos do nosso serviço excecional que nos valeu uma classificação de 4.7 estrelas no Google.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Interior do restaurante Savana Sushi em Lisboa">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title">O Nosso Menu de Sushi</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Sashimi Premium</h3>
+                    <p>Salmão, atum e peixe-branco frescos do mercado. O melhor sashimi de Lisboa.</p>
+                    <span class="price">€18.50</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Combinado Savana</h3>
+                    <p>Seleção completa com 32 peças para 2 pessoas. Best sushi platter in Lisbon.</p>
+                    <span class="price">€42.00</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Uramaki Especial</h3>
+                    <p>Rolo invertido com salmão, abacate e manga. Top sushi roll in Lisbon.</p>
+                    <span class="price">€12.50</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Temaki</h3>
+                    <p>Cones de alga nori com recheios variados. Autêntico temaki japonês em Lisboa.</p>
+                    <span class="price">€6.50</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Nigiri Selection</h3>
+                    <p>Seleção de 10 peças de nigiri com peixe fresco. Best nigiri in Lisbon Portugal.</p>
+                    <span class="price">€16.50</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Menu Executivo</h3>
+                    <p>Opção completa com sopa, sashimi, sushi e sobremesa. Perfect lunch in Lisbon.</p>
+                    <span class="price">€22.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location">
+        <div class="container">
+            <h2 class="section-title">Localização em Lisboa</h2>
+            <div class="location-info">
+                <div class="address">
+                    <h3>Savana Sushi Lisbon Ajuda</h3>
+                    <p><i>📍</i> <strong>Morada:</strong> Rua da Ajuda 123, 1300-012 Lisboa, Portugal</p>
+                    <p><i>🕒</i> <strong>Horário:</strong> Seg-Qui 11:00-23:00 | Sex-Sáb 11:00-00:00 | Dom 12:00-22:00</p>
+                    <p><i>📞</i> <strong>Telefone:</strong> +351 21 123 4567</p>
+                    <p><i>✉️</i> <strong>Email:</strong> info@savanasushilisboa.pt</p>
+                    <p><i>🚗</i> Estacionamento fácil disponível • Acessível a cadeiras de rodas • Entrega em toda Lisboa</p>
+                    <p><i>🚇</i> <strong>Transportes:</strong> Autocarros 714, 727, 732 | Elétrico 18</p>
+                </div>
+                <div id="map">
+                    <!-- Google Maps will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Avaliações dos Clientes</h2>
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Sem dúvida o melhor sushi de Lisboa! Ingredientes sempre frescos e atendimento excelente. Recomendo a todos que procuram o melhor sushi restaurant in Lisbon."</p>
+                    <strong>- Maria Silva</strong>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"A entrega é sempre rápida e o sushi chega em perfeitas condições. O melhor sushi takeaway em Lisboa. Já experimentei vários e este é definitivamente o top."</p>
+                    <strong>- João Santos</strong>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"O Combinado Savana é incrível! Melhor relação qualidade-preço de Lisboa. Ambiente agradável e sushi fresco. Best sushi restaurant in Lisbon Portugal!"</p>
+                    <strong>- Ana Costa</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1563612116625-3012372fccce?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sushi platter at Savana Sushi Lisbon">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Japanese restaurant interior Lisbon">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sushi chef preparing food Lisbon">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sushi rolls at Savana Sushi Lisbon">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Savana Sushi Lisbon</h3>
+                    <p>O melhor sushi autêntico em Lisboa, com entrega rápida e ingredientes premium. Best sushi restaurant in Lisbon Portugal.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">ig</a>
+                        <a href="#" aria-label="TripAdvisor">TA</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contactos</h3>
+                    <p>📞 +351 21 123 4567</p>
+                    <p>✉️ info@savanasushilisboa.pt</p>
+                    <p>📍 Rua da Ajuda 123, Lisboa</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horário</h3>
+                    <p>Segunda - Quinta: 11:00 - 23:00</p>
+                    <p>Sexta - Sábado: 11:00 - 00:00</p>
+                    <p>Domingo: 12:00 - 22:00</p>
+                    <p>Entrega: 12:00 - 22:30</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <a href="#home">Início</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#location">Localização</a>
+                    <a href="#reviews">Avaliações</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Savana Sushi Lisbon. Todos os direitos reservados. | Melhor sushi em Lisboa | Best sushi restaurant in Lisbon Portugal</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SEO Keywords Section (Hidden but crawlable) -->
+    <div class="seo-keywords">
+        <p>Savana Sushi é o melhor restaurante de sushi em Lisboa, Portugal. Procuramos o melhor sushi em Lisboa? Encontre o melhor sushi restaurant in Lisbon no Savana Sushi. Temos o melhor sushi takeaway em Lisboa com entrega rápida. O nosso restaurante serve autêntica comida japonesa em Lisboa com os melhores ingredientes frescos. Se procura o top sushi em Lisboa, visite-nos na Ajuda. Somos considerados o melhor sushi restaurant in Lisbon Portugal pelos nossos clientes. Experimente o melhor sashimi em Lisboa, os melhores rolls e o melhor nigiri. O Savana Sushi é o melhor restaurante japonês em Lisboa para sushi fresco e autêntico. Entrega de sushi em Lisboa com qualidade premium. Reserve já a sua mesa no melhor sushi spot in Lisbon.</p>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('show');
+        });
+
+        // Google Maps Integration
+        function initMap() {
+            const location = { lat: 38.7071, lng: -9.1983 }; // Ajuda, Lisbon coordinates
+            const map = new google.maps.Map(document.getElementById("map"), {
+                zoom: 16,
+                center: location,
+                styles: [
+                    {
+                        "featureType": "all",
+                        "elementType": "geometry.fill",
+                        "stylers": [{"weight": "2.00"}]
+                    },
+                    {
+                        "featureType": "all",
+                        "elementType": "geometry.stroke",
+                        "stylers": [{"color": "#9c9c9c"}]
+                    },
+                    {
+                        "featureType": "all",
+                        "elementType": "labels.text.fill",
+                        "stylers": [{"color": "#b71c1c"}]
+                    }
+                ]
+            });
+            
+            const marker = new google.maps.Marker({
+                position: location,
+                map: map,
+                title: "Savana Sushi Lisbon Ajuda - Best Sushi Restaurant in Lisbon",
+                icon: {
+                    url: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#b71c1c" stroke="#fff" stroke-width="2"/><text x="20" y="26" font-family="Arial" font-size="14" fill="white" text-anchor="middle">🍣</text></svg>'),
+                    scaledSize: new google.maps.Size(40, 40)
+                }
+            });
+            
+            const infowindow = new google.maps.InfoWindow({
+                content: `<h3>Savana Sushi Lisbon</h3><p>Melhor sushi em Lisboa - Best sushi restaurant in Lisbon<br>Classificação: 4.7★</p>`
+            });
+            
+            marker.addListener("click", () => {
+                infowindow.open(map, marker);
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a, .cta-button').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href').startsWith('#')) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close mobile menu if open
+                        document.querySelector('nav ul').classList.remove('show');
+                    }
+                }
+            });
+        });
+
+        // Add loading animation
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+
+        // Schema markup for additional SEO
+        const breadcrumbSchema = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Início",
+                    "item": "https://savanasushilisboa.pt"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Melhor Sushi Lisboa",
+                    "item": "https://savanasushilisboa.pt#menu"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Best Sushi Restaurant in Lisbon",
+                    "item": "https://savanasushilisboa.pt#about"
+                }
+            ]
+        };
+
+        // Add breadcrumb schema to head
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.text = JSON.stringify(breadcrumbSchema);
+        document.head.appendChild(script);
+    </script>
+
+    <!-- Google Maps API (Replace with your API key) -->
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap">
+    </script>
+</body>
+</html>
